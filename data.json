@@ -1,0 +1,42 @@
+{
+    "metrics": [
+        {
+            "title": "ventas del mes",
+            "value": "$2,000"
+        },
+        {
+            "title": "mes",
+            "value": "febrero"
+        },
+        {
+            "title": "Dólar del Día",
+            "value": "397.00 Bs"
+        }
+    ],
+    "transactions": [
+        {
+            "id": "1/2/2026",
+            "product": "58.000 Bs",
+            "date": "2.000 Bs",
+            "amount": 30.00
+        },
+        {
+            "id": "2/2/2026",
+            "product": "60.000 Bs",
+            "date": "1.500 Bs",
+            "amount": 80.00
+        },
+        {
+            "id": "3/2/2026",
+            "product": "55.000 Bs",
+            "date": "2.500 Bs",
+            "amount": 20.00
+        },
+        {
+            "id": "4/2/2026",
+            "product": "70.000 Bs",
+            "date": "2.000 Bs",
+            "amount": 8.00
+        }
+    ]
+}
